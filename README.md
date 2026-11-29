@@ -1,5 +1,4 @@
-# Group-1
-Placeholder description.
+# Crewcial
 
 Team
 - Name: Jan Errol Manalad | GitHub: tuareee | Role: Product Owner (does not code)
