@@ -1,7 +1,7 @@
 {
-  "name": "campus-merch-shop",
+  "name": "crewcial",
   "version": "1.0.0",
-  "description": "Campus Merch Shop starter app",
+  "description": "crewcial starter app",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
